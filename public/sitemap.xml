@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.suzip.kr/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/briefing</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -17,6 +17,12 @@
     <lastmod>2026-09-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.suzip.kr/briefing/2026-11-30</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/briefing/2026-11-29</loc>
@@ -2120,7 +2126,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A14072701</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2258,7 +2264,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10027289</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2477,7 +2483,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13377703</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2661,7 +2667,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10026748</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3664,7 +3670,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13003007</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3826,7 +3832,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13010006</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3999,7 +4005,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10020919</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4668,7 +4674,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13113007</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5006,7 +5012,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13610007</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5113,13 +5119,13 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10023926</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10025638</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5163,7 +5169,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13611007</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5389,7 +5395,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13613008</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5438,7 +5444,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10020716</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5519,7 +5525,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13615003</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -5614,7 +5620,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A14272304</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6068,7 +6074,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13202312</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6196,7 +6202,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13204105</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6247,13 +6253,13 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13204408</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13204409</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6294,7 +6300,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13204510</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -6408,7 +6414,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13201209</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7269,7 +7275,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13982604</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7577,13 +7583,13 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13986306</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13986504</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7971,7 +7977,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10024831</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8533,7 +8539,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10026370</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8835,7 +8841,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A12013003</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8905,7 +8911,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10027817</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -8992,7 +8998,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A12175203</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -9748,7 +9754,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A15807101</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -10318,7 +10324,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10024872</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -10449,7 +10455,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A15884703</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -10925,7 +10931,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A15701003</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -10946,7 +10952,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A15701007</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -10998,7 +11004,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A15792602</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -11286,7 +11292,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A15728009</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -11639,7 +11645,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A15288814</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -11903,7 +11909,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A15286809</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -12104,7 +12110,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A15209002</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -12157,7 +12163,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A15209207</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -12739,8 +12745,9 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A15003002</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10024490</loc>
@@ -13888,7 +13895,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A15606006</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -13899,7 +13906,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A15676702</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -14143,7 +14150,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10022093</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -14179,7 +14186,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A15676512</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -14216,7 +14223,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10020786</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -14348,7 +14355,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10020718</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -14374,7 +14381,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10023372</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -14411,7 +14418,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10025428</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -14452,7 +14459,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A15105301</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -14468,13 +14475,13 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A15105503</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A15105602</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -14521,7 +14528,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A15178201</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -14532,13 +14539,13 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A15178203</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A15178204</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -14569,7 +14576,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A15192202</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -14585,7 +14592,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10021418</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -14606,7 +14613,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10022801</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -14653,7 +14660,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A15101504</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -14681,13 +14688,13 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A15101509</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A15101702</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -14738,7 +14745,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A15179403</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -14894,7 +14901,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13706002</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -15005,13 +15012,13 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13713001</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13713002</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -15037,7 +15044,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13778202</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -15085,7 +15092,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13778212</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -15096,13 +15103,13 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13778214</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13778306</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -15128,7 +15135,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10020557</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -15335,7 +15342,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10023043</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -15387,7 +15394,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13704104</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -15415,7 +15422,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13776509</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -15501,7 +15508,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10023049</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -15527,7 +15534,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10024156</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -15560,7 +15567,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10025375</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -15777,7 +15784,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13792001</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -15976,7 +15983,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10023348</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -15992,7 +15999,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10024564</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -16004,7 +16011,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10025675</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -16051,7 +16058,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13593908</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -16193,7 +16200,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10023020</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -16381,7 +16388,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13528004</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -16433,7 +16440,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13583507</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -16495,13 +16502,13 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10023129</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10023245</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -16517,7 +16524,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10024501</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -16558,7 +16565,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13572601</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -16584,7 +16591,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13511004</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -16641,7 +16648,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13519004</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -16662,7 +16669,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10022652</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -16673,7 +16680,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10023314</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -16690,7 +16697,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13519008</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -16729,13 +16736,13 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10023547</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10024216</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -16781,7 +16788,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13593802</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -16812,7 +16819,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10025204</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -16845,13 +16852,13 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13522008</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13552001</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -16968,7 +16975,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13527203</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -17024,13 +17031,13 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10023070</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10023599</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -17041,25 +17048,25 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13822001</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13822002</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13822003</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13822004</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -17086,7 +17093,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13879102</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -17097,7 +17104,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10020230</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -17128,13 +17135,13 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13824005</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13824006</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -17335,7 +17342,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10025850</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -17406,7 +17413,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13880806</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -17453,7 +17460,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10022621</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -17507,7 +17514,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13820201</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -17533,7 +17540,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10026682</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -17656,7 +17663,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13805002</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -17748,7 +17755,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13873701</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -17769,7 +17776,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10023887</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -17801,13 +17808,13 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10024492</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10024577</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -17824,13 +17831,13 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10025284</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13811001</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -17846,7 +17853,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13811204</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -17898,7 +17905,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10026961</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -17939,7 +17946,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10025415</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -17955,7 +17962,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13407104</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -18012,7 +18019,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10020628</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -18028,13 +18035,13 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10025263</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10027207</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -18071,7 +18078,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10023855</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -18082,7 +18089,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10024420</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -18099,7 +18106,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10025010</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -18110,7 +18117,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10025112</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -18126,7 +18133,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13472701</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -18142,13 +18149,13 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10020684</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10020736</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -18226,7 +18233,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10021122</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -18328,7 +18335,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13405201</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -18344,7 +18351,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13485302</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -18370,7 +18377,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10022996</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -18458,7 +18465,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10023670</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -18469,7 +18476,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10023979</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -18536,7 +18543,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13402304</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -18547,7 +18554,7 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A13472201</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -18603,19 +18610,19 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10024410</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10024421</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10024422</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -18632,13 +18639,13 @@
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10024487</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.suzip.kr/apt/A10027638</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
