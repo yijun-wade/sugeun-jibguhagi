@@ -6,7 +6,20 @@
     <description>퇴근 후 이불 속에서 하는 임장. 부동산 뉴스를 실수요자 관점으로 풀어드려요.</description>
     <language>ko</language>
     <atom:link href="https://www.suzip.kr/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 03:17:47 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:37:51 GMT</lastBuildDate>
+    <item>
+      <title>고금리·전세 부족, 내년 서울 집값 3% 상승 예상</title>
+      <link>https://www.suzip.kr/briefing/2026-12-01</link>
+      <guid isPermaLink="true">https://www.suzip.kr/briefing/2026-12-01</guid>
+      <pubDate>Mon, 30 Nov 2026 22:00:00 GMT</pubDate>
+      <description>• 내년 서울 전세값이 3~4% 오르면서 매매가 상승률을 웃돌 것으로 예상된다.
+• 주택담보대출 금리가 연 5%에 육박하면서 14년 만에 중소기업 대출금리보다 역전됐다.
+• 입주 직전 아파트 중 4가구 중 1가구가 분양가보다 싼 '마이너스 프리미엄' 상태다.
+
+정부 의도: 정부는 금리 인상으로 물가를 잡으려 하면서도 국민 생활비 부담을 덜기 위해 노력 중이다. 부동산 정보 공개 확대와 세제 개편으로 실제 거주 목적의 주택 구매를 장려하고, 투기 수요를 억제하려는 의도로 보인다.
+
+시장 변화: 고금리와 입주 물량 감소로 전세 시장이 더 오를 가능성이 높다. 집을 사기 어려워진 사람들이 전세로 돌아가면서 전세 수급이 긴장할 것 같다.</description>
+    </item>
     <item>
       <title>집값 하락·전세난·금리 상승, 삼중고 시작</title>
       <link>https://www.suzip.kr/briefing/2026-11-30</link>
@@ -253,19 +266,6 @@
 정부 의도: 정부는 과도한 영끌(영혼까지 끌어모아 사는 것)을 막고 집값을 안정시키려고 대출을 엄하게 제한하고 있다. 1주택 가구도 세금을 더 내도록 해서 투기를 줄이려는 것인데, 결국 집값 상승을 막으려는 게 목표다.
 
 시장 변화: 대출을 못 받으니 전셋값이 오히려 더 올라가고 있고, 강남권 규제를 피해 비규제지역 집값까지 오르는 현상이 생겼다. 세입자들은 전세를 못 구해서 월세로 내려가거나 다세대·빌라로 옮기는 상황이 벌어지고 있다.</description>
-    </item>
-    <item>
-      <title>종부세 개편 vs 매물 품귀, 부동산 정책 엇박자 심화</title>
-      <link>https://www.suzip.kr/briefing/2026-11-11</link>
-      <guid isPermaLink="true">https://www.suzip.kr/briefing/2026-11-11</guid>
-      <pubDate>Tue, 10 Nov 2026 22:00:00 GMT</pubDate>
-      <description>• 정부와 여당이 1주택자 종부세(집을 많이 가진 사람에게 매기는 세금) 개편을 두고 의견이 엇갈리면서 정책 방향이 불확실해진 상태다.
-• 서울 아파트 매물은 8만 건으로 많지만 전세는 2만 건으로 부족해서, 매매는 팔려고 하는데 전세는 못 찾는 역현상이 벌어지고 있다.
-• 서울 집값과 전세값이 올해 8% 이상 올라서 실수요자들이 경기도 등 지역으로 이사를 가고 있지만 거기도 집값이 올라가고 있다.
-
-정부 의도: 정부는 주택 공급을 빠르게 늘리고 세금 부담을 줄여서 집 사려는 사람들을 도우려고 한다. 하지만 여당과 야당이 세금 정책을 놓고 싸우면서 실제 정책 추진이 제대로 되지 않고 있는 상황이다.
-
-시장 변화: 매매 매물이 많이 쌓이면서 팔기는 어려워질 가능성이 높고, 전세 공급이 부족해서 전세값이 계속 오를 수 있다. 결국 집을 사든 전세를 들어가든 비용 부담이 계속 늘어날 것으로 보인다.</description>
     </item>
   </channel>
 </rss>
