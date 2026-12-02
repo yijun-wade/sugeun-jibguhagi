@@ -6,7 +6,20 @@
     <description>퇴근 후 이불 속에서 하는 임장. 부동산 뉴스를 실수요자 관점으로 풀어드려요.</description>
     <language>ko</language>
     <atom:link href="https://www.suzip.kr/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 01 Dec 2026 10:37:51 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 17:20:57 GMT</lastBuildDate>
+    <item>
+      <title>대출 규제로 15억 기준선 고착, 전세난 심화</title>
+      <link>https://www.suzip.kr/briefing/2026-12-03</link>
+      <guid isPermaLink="true">https://www.suzip.kr/briefing/2026-12-03</guid>
+      <pubDate>Wed, 02 Dec 2026 22:00:00 GMT</pubDate>
+      <description>• 정부 대출 규제로 서울 아파트가 15억원을 중심으로 나뉘면서 소형 아파트 쏠림 현상 가속화
+• 매매시장 위축 속 전세가격은 계속 오르고 있어 전·월세 거주자들의 주거비 부담 증가
+• 국세청이 다주택자 위장매매 적발에 집중하면서 투자목적 거래 규제 강화
+
+정부 의도: 고가주택 대출을 막아서 무리한 집값 상승을 꺾으려는 의도입니다. 대신 15억원 이하 중소형 아파트에 대출을 풀어주면서 서민들도 집을 살 수 있게 하려는 거죠. 동시에 투기꾼들의 편법을 적발해서 시장을 정상화하려고 합니다.
+
+시장 변화: 매매시장에서는 15억원 이하 아파트로 수요가 몰리면서 가격 경쟁이 심해질 예정입니다. 반면 대출받기 어려워진 사람들이 전세를 찾으면서 전세가격은 계속 오를 가능성이 높습니다.</description>
+    </item>
     <item>
       <title>고금리·전세 부족, 내년 서울 집값 3% 상승 예상</title>
       <link>https://www.suzip.kr/briefing/2026-12-01</link>
@@ -253,19 +266,6 @@
 정부 의도: 작년부터 강하게 밀어붙인 주택담보대출 규제가 드디어 효과를 내고 있다. 정부는 계속 올라만 가던 서울 집값을 안정시키고, 매물을 충분히 풀어서 구매자들의 선택폭을 넓히려고 한다.
 
 시장 변화: 매물이 늘어나면서 구매자가 협상할 여지가생기고, 집값 상승폭이 꺾이고 있다. 다만 아직 완전한 하락장은 아니고, 가격 조정 정도 수준이다.</description>
-    </item>
-    <item>
-      <title>대출규제 강화로 전세품귀·가격상승, 실수요자 '이중고'</title>
-      <link>https://www.suzip.kr/briefing/2026-11-12</link>
-      <guid isPermaLink="true">https://www.suzip.kr/briefing/2026-11-12</guid>
-      <pubDate>Wed, 11 Nov 2026 22:00:00 GMT</pubDate>
-      <description>• 서울 전셋값이 7억 원을 넘으면서 1년 사이 전세 매물이 30% 급감했다.
-• 정부의 대출 규제로 비규제지역 집값이 올라 '풍선효과'가 나타나고 있다.
-• 계약갱신청구권을 써서라도 전세를 지키려는 세입자들이 늘고 있다.
-
-정부 의도: 정부는 과도한 영끌(영혼까지 끌어모아 사는 것)을 막고 집값을 안정시키려고 대출을 엄하게 제한하고 있다. 1주택 가구도 세금을 더 내도록 해서 투기를 줄이려는 것인데, 결국 집값 상승을 막으려는 게 목표다.
-
-시장 변화: 대출을 못 받으니 전셋값이 오히려 더 올라가고 있고, 강남권 규제를 피해 비규제지역 집값까지 오르는 현상이 생겼다. 세입자들은 전세를 못 구해서 월세로 내려가거나 다세대·빌라로 옮기는 상황이 벌어지고 있다.</description>
     </item>
   </channel>
 </rss>
