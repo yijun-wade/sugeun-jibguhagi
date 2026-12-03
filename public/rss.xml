@@ -6,7 +6,20 @@
     <description>퇴근 후 이불 속에서 하는 임장. 부동산 뉴스를 실수요자 관점으로 풀어드려요.</description>
     <language>ko</language>
     <atom:link href="https://www.suzip.kr/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 02 Dec 2026 17:20:57 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:26:30 GMT</lastBuildDate>
+    <item>
+      <title>서울 집값 95주만에 하락…금리·규제가 발목</title>
+      <link>https://www.suzip.kr/briefing/2026-12-04</link>
+      <guid isPermaLink="true">https://www.suzip.kr/briefing/2026-12-04</guid>
+      <pubDate>Thu, 03 Dec 2026 22:00:00 GMT</pubDate>
+      <description>• 서울 아파트가 95주(약 2년)간의 역대 최장 상승세를 멈추고 하락으로 돌아섰다.
+• 강남에서 시작된 가격 하락이 한강벨트까지 확산하면서 전역적 약세가 나타나고 있다.
+• 주택담보대출 금리가 연 4.98%로 14년 7개월 만에 최고 수준에 올랐고, 대출 규제도 강해졌다.
+
+정부 의도: 정부는 계속된 집값 상승으로 인한 서민들의 주거 부담을 줄이기 위해 금리 인상과 대출 규제를 강화했다. 더 이상의 가격 거품을 막고 실제 살 수 있는 수준의 집값으로 조정하려는 것이다.
+
+시장 변화: 금리가 오르고 돈 빌리기가 어려워지자 집을 사려던 사람들이 발을 빼면서 거래가 둔화됐다. 집을 팔아야 하는 사람은 늘어나지만 사려는 사람은 줄어드는 '공급 과잉, 수요 부족' 상황이 계속될 것으로 보인다.</description>
+    </item>
     <item>
       <title>대출 규제로 15억 기준선 고착, 전세난 심화</title>
       <link>https://www.suzip.kr/briefing/2026-12-03</link>
@@ -253,19 +266,6 @@
 정부 의도: 정부는 대출규제와 규제지역 완화 정책으로 과열된 부동산 시장을 진정시키려 하고 있다. 동시에 주택 공급을 확대해 근본적인 수급 불균형을 해결하려는 의도다. 결국 집값을 안정시키면서도 서민의 주거 문제를 풀려는 이중 목표를 갖고 있다.
 
 시장 변화: 대출이 어려워지자 집을 못 사는 사람들이 전세나 월세로 밀려나고 있어 임대료가 빠르게 오르고 있다. 2027년에는 공급 부족으로 전세가격이 집값보다 더 오를 가능성이 높으며, 중소형 건설사 중심으로 투자 심화가 예상된다.</description>
-    </item>
-    <item>
-      <title>서울 집값 상승 둔화, 매물 40% 증가로 시장 안정화</title>
-      <link>https://www.suzip.kr/briefing/2026-11-13</link>
-      <guid isPermaLink="true">https://www.suzip.kr/briefing/2026-11-13</guid>
-      <pubDate>Thu, 12 Nov 2026 22:00:00 GMT</pubDate>
-      <description>• 서울 아파트 매매 매물이 8만건을 넘어 연초 대비 40% 이상 증가하며 연중 최고치를 기록했다.
-• 내년 집값 2%, 전셋값 4.5% 상승으로 예상되며 올해보다 상승폭이 둔화할 것으로 전망된다.
-• 25억원 초과 주택 대출 규제(최대 2억원 한도)로 강동·성동구 등에서 가격 하락이 시작됐다.
-
-정부 의도: 작년부터 강하게 밀어붙인 주택담보대출 규제가 드디어 효과를 내고 있다. 정부는 계속 올라만 가던 서울 집값을 안정시키고, 매물을 충분히 풀어서 구매자들의 선택폭을 넓히려고 한다.
-
-시장 변화: 매물이 늘어나면서 구매자가 협상할 여지가생기고, 집값 상승폭이 꺾이고 있다. 다만 아직 완전한 하락장은 아니고, 가격 조정 정도 수준이다.</description>
     </item>
   </channel>
 </rss>
