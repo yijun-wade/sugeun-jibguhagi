@@ -6,7 +6,20 @@
     <description>퇴근 후 이불 속에서 하는 임장. 부동산 뉴스를 실수요자 관점으로 풀어드려요.</description>
     <language>ko</language>
     <atom:link href="https://www.suzip.kr/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 13 Dec 2026 09:32:13 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:56:34 GMT</lastBuildDate>
+    <item>
+      <title>집값 하락에 전세난까지…공급 확대로 시장 안정 추진</title>
+      <link>https://www.suzip.kr/briefing/2026-12-14</link>
+      <guid isPermaLink="true">https://www.suzip.kr/briefing/2026-12-14</guid>
+      <pubDate>Sun, 13 Dec 2026 22:00:00 GMT</pubDate>
+      <description>• 서울 고가 아파트는 2% 내린 반면 6~9억대 중저가는 21% 올라 양극화 심화 중
+• 정부가 5년간 100만 가구 공급과 함께 토허구역 1년 연장으로 집값 안정에 나섬
+• 전세 물량 부족으로 임차인 부담이 커지는 상황에서 LH 매입임대주택 공급 확대
+
+정부 의도: 집값이 계속 흔들리고 갭투자(전세 끼고 매매)로 시장이 불안정해지자, 근본적으로 집을 더 많이 지어서 수급 불균형을 해소하려는 것. 동시에 거래 규제로 단기 투기를 막으면서 시장 심리를 안정화시키려는 의도.
+
+시장 변화: 중저가 아파트 가격 상승이 꺾일 가능성이 높아지고, 전세 물량이 조금씩 늘어나면서 전세난이 완화될 것으로 예상됨. 다만 금리와 대출 규제로 인해 매매 시장의 거래 문턱은 여전히 높을 전망.</description>
+    </item>
     <item>
       <title>투기 단속 강화, 큰집 선호층 급감</title>
       <link>https://www.suzip.kr/briefing/2026-12-13</link>
@@ -253,19 +266,6 @@
 정부 의도: 정부는 공급 부족으로 인한 주택난을 해결하기 위해 직접 나서서 집을 지어 공급하려고 합니다. 동시에 부동산 과열(너무 오르거나 떨어지는 것)을 막으면서 금융을 첨단산업으로 돌려 경제 전체를 살리려는 의도입니다.
 
 시장 변화: 정부의 적극적 공급에도 불구하고 현재 대출 규제가 강해서 실제 수요자들은 집을 사기 어려워지고 있습니다. 대신 자본이 많은 투자자들은 현금으로 움직이면서 강남 같은 핵심지역으로 쏠리는 현상이 심해질 것으로 보입니다.</description>
-    </item>
-    <item>
-      <title>강남 약세에 전세난 심화, 금리 인상 임박</title>
-      <link>https://www.suzip.kr/briefing/2026-11-23</link>
-      <guid isPermaLink="true">https://www.suzip.kr/briefing/2026-11-23</guid>
-      <pubDate>Sun, 22 Nov 2026 22:00:00 GMT</pubDate>
-      <description>• 강남 매매가는 15주 연속 하락하는데 전셋값은 가파르게 올라 매매와 전세가 반대 방향으로 움직이고 있다.
-• 한은이 26일 금리 인상을 추진 중이며, 정부는 부동산 담보대출에 몰린 자금을 기업과 첨단산업으로 돌리려 한다.
-• 대출 규제로 집 구입을 미룬 수요가 전세시장으로 몰리면서 서울 전셋값 상승률이 작년의 4배에 가까워졌다.
-
-정부 의도: 지금 너무 많은 돈이 부동산과 집에 묶여 있다고 본다. 금리를 올리고 대출을 줄여서 그 돈이 기업 투자와 혁신산업으로 흐르게 만들려는 거다. 경제 전체를 살리려는 움직임이다.
-
-시장 변화: 금리 인상으로 주택담보대출을 받기가 더 어려워질 테니 집을 사려던 사람들이 더 많이 전세로 눈을 돌릴 것 같다. 그러면 전세 공급 부족이 더 심해져서 전셋값이 계속 오를 가능성이 높다.</description>
     </item>
   </channel>
 </rss>
