@@ -6,7 +6,20 @@
     <description>퇴근 후 이불 속에서 하는 임장. 부동산 뉴스를 실수요자 관점으로 풀어드려요.</description>
     <language>ko</language>
     <atom:link href="https://www.suzip.kr/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 01:03:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:13:15 GMT</lastBuildDate>
+    <item>
+      <title>정부 50조 투입, 집값 잡으면서 청년 전월세 지원 확대</title>
+      <link>https://www.suzip.kr/briefing/2026-12-22</link>
+      <guid isPermaLink="true">https://www.suzip.kr/briefing/2026-12-22</guid>
+      <pubDate>Mon, 21 Dec 2026 22:00:00 GMT</pubDate>
+      <description>• 내년 22만 가구 주택 공급하고 청년 전월세 대출을 만 39세까지 확대, 보증금 상한도 올린다.
+• 11월 서울 아파트 매매 거래가 전월 대비 27% 급감했지만 가격은 동북권과 서남권에서 오르고 있다.
+• 국토연구원이 집값 오를 때는 대출 규제와 공급을 함께 써야 효과가 있다고 발표했다.
+
+정부 의도: 체감경기가 떨어지고 부동산 가격이 올라가면서 국민 부담이 커졌다. 정부는 집을 많이 짓고 청년들이 전월세를 쉽게 구할 수 있도록 돈을 풀어서 민생을 개선하려고 한다. 동시에 대출 규제로 집값 상승을 억제하려는 투 트랙 전략이다.
+
+시장 변화: 공급이 늘어나면서 장기적으로는 집값 오름세가 둔화될 것으로 보인다. 다만 규제지역의 수요가 주변 지역으로 옮겨가면서 지역별 가격 편차는 더 벌어질 수 있다. 전세 시장은 정책 대출 지원 확대로 거래가 조금 살아날 가능성이 있다.</description>
+    </item>
     <item>
       <title>서울 집값 하락, 전세난은 계속…대출 규제 강화</title>
       <link>https://www.suzip.kr/briefing/2026-12-21</link>
@@ -253,19 +266,6 @@
 정부 의도: 정부는 금리 인상으로 물가를 잡으려 하면서도 국민 생활비 부담을 덜기 위해 노력 중이다. 부동산 정보 공개 확대와 세제 개편으로 실제 거주 목적의 주택 구매를 장려하고, 투기 수요를 억제하려는 의도로 보인다.
 
 시장 변화: 고금리와 입주 물량 감소로 전세 시장이 더 오를 가능성이 높다. 집을 사기 어려워진 사람들이 전세로 돌아가면서 전세 수급이 긴장할 것 같다.</description>
-    </item>
-    <item>
-      <title>집값 하락·전세난·금리 상승, 삼중고 시작</title>
-      <link>https://www.suzip.kr/briefing/2026-11-30</link>
-      <guid isPermaLink="true">https://www.suzip.kr/briefing/2026-11-30</guid>
-      <pubDate>Sun, 29 Nov 2026 22:00:00 GMT</pubDate>
-      <description>• 서울 아파트 가격이 11월 들어 하락세로 돌아섰고, 압구정 같은 강남도 36억 원대 떨어짐.
-• 전세 매물 부족으로 전셋값이 계속 오르는 반면 주담대 금리가 4.98%로 치솟아 대출비용 부담 심화.
-• 종부세(고급주택세) 인상으로 고가주택 소유자들의 세금 부담이 늘어나면서 불만 고조.
-
-정부 의도: 정부는 수도권 집값을 억제하고 서민 부담을 줄이려고 종부세를 올리고 대출을 까다롭게 했습니다. 하지만 지역마다 다른 시장 상황을 반영하려다 보니 부산 같은 지방에서는 거래가 급감하는 부작용이 나타나고 있습니다.
-
-시장 변화: 서울 집값이 조정 국면으로 접어들면서 매매 시장이 차갑고 있습니다. 대신 전세 매물이 줄어 전셋값은 계속 오르는 현상이 벌어지고 있으며, 금리 인상으로 빌려 쓰는 비용도 무거워졌습니다.</description>
     </item>
   </channel>
 </rss>
