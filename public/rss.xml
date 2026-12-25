@@ -6,7 +6,20 @@
     <description>퇴근 후 이불 속에서 하는 임장. 부동산 뉴스를 실수요자 관점으로 풀어드려요.</description>
     <language>ko</language>
     <atom:link href="https://www.suzip.kr/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 02:22:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:21:34 GMT</lastBuildDate>
+    <item>
+      <title>강남 약세로 서울 아파트 매매 균형점 근접</title>
+      <link>https://www.suzip.kr/briefing/2026-12-25</link>
+      <guid isPermaLink="true">https://www.suzip.kr/briefing/2026-12-25</guid>
+      <pubDate>Thu, 24 Dec 2026 22:00:00 GMT</pubDate>
+      <description>• 서울 아파트 매매수급지수가 100.8으로 1년 3개월 만에 최저치를 기록했으며, 강남3구 중심으로 매수세가 위축되고 있다.
+• 전세시장은 여전히 공급 부족 상태로 수요가 많아서 전세값이 내려가지 않고 있다.
+• 고가주택 대출 규제로 15억 원 초과 주택의 경우 최대 4억 원까지만 대출받을 수 있어 잔금 부담이 커지고 있다.
+
+정부 의도: 서민과 청년층의 주거 불안을 해소하기 위해 고가 부동산에 대한 규제를 유지하면서 동시에 신도시 개발 등으로 주택 공급을 늘리려고 한다. 강남 중심의 투기 수요를 억제하고, 실제로 집이 필요한 사람들을 보호하려는 정책 방향이다.
+
+시장 변화: 매매 시장은 수요와 공급이 거의 같아지면서 더 이상 집값이 올라가기 어려운 상황이 되고 있다. 대신 전세 시장은 공급이 부족해서 전세를 구하려는 사람들 사이에 경쟁이 계속될 것 같다.</description>
+    </item>
     <item>
       <title>전세난 심화, 청년·신혼부부 지원 강화</title>
       <link>https://www.suzip.kr/briefing/2026-12-24</link>
@@ -253,19 +266,6 @@
 정부 의도: 정부는 부동산과 금융자산으로만 부자가 되는 불공정한 구조를 바꾸려고 한다. 근로소득으로는 집을 못 사는 청년층을 돕고, 전세난을 완화하면서 집값 거품을 빼기 위한 정책들을 시행하고 있는 것이다.
 
 시장 변화: 매매가는 조정 국면에 접어들고 있지만 전세가는 계속 오를 것으로 보인다. 대출 규제가 강해지면서 무주택자들은 비싼 아파트를 피하고 싼 아파트로 집중되는 쏠림 현상이 나타날 것 같다.</description>
-    </item>
-    <item>
-      <title>서울 집값 95주만에 하락…금리·규제가 발목</title>
-      <link>https://www.suzip.kr/briefing/2026-12-04</link>
-      <guid isPermaLink="true">https://www.suzip.kr/briefing/2026-12-04</guid>
-      <pubDate>Thu, 03 Dec 2026 22:00:00 GMT</pubDate>
-      <description>• 서울 아파트가 95주(약 2년)간의 역대 최장 상승세를 멈추고 하락으로 돌아섰다.
-• 강남에서 시작된 가격 하락이 한강벨트까지 확산하면서 전역적 약세가 나타나고 있다.
-• 주택담보대출 금리가 연 4.98%로 14년 7개월 만에 최고 수준에 올랐고, 대출 규제도 강해졌다.
-
-정부 의도: 정부는 계속된 집값 상승으로 인한 서민들의 주거 부담을 줄이기 위해 금리 인상과 대출 규제를 강화했다. 더 이상의 가격 거품을 막고 실제 살 수 있는 수준의 집값으로 조정하려는 것이다.
-
-시장 변화: 금리가 오르고 돈 빌리기가 어려워지자 집을 사려던 사람들이 발을 빼면서 거래가 둔화됐다. 집을 팔아야 하는 사람은 늘어나지만 사려는 사람은 줄어드는 '공급 과잉, 수요 부족' 상황이 계속될 것으로 보인다.</description>
     </item>
   </channel>
 </rss>
